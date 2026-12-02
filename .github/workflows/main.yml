@@ -2,8 +2,12 @@ name: Update lunch menus
 
 on:
   schedule:
-    - cron: '0 8 * * 1-5'
-    - cron: '0 9 * * 1-5'
+    # Primary run at 09:50 Europe/Prague.
+    - cron: '50 9 * * 1-5'
+      timezone: 'Europe/Prague'
+    # Backup run at 10:10 Europe/Prague if menus are still missing or incomplete.
+    - cron: '10 10 * * 1-5'
+      timezone: 'Europe/Prague'
   workflow_dispatch:
 
 permissions:
@@ -21,37 +25,42 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Check Prague time
-        id: timecheck
+      - name: Check whether all six menus are already updated today
+        id: freshness
         run: |
-          HOUR=$(TZ=Europe/Prague date +%H)
-          if [ "$HOUR" = "10" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "run=true" >> $GITHUB_OUTPUT
+          TODAY=$(TZ=Europe/Prague date +'%d.%m.%Y')
+          if jq -e --arg today "$TODAY" '
+            .date == $today and
+            ([.restaurants[]? | select(.ok == true)] | length) >= 6
+          ' data/menu.json >/dev/null; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "All six restaurant menus are already updated today ($TODAY). Skipping backup run."
           else
-            echo "run=false" >> $GITHUB_OUTPUT
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "Menu data is missing, stale, or incomplete. Running scraper for $TODAY."
           fi
 
       - name: Set up Python
-        if: steps.timecheck.outputs.run == 'true'
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.freshness.outputs.run == 'true' }}
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
 
       - name: Install Python dependencies
-        if: steps.timecheck.outputs.run == 'true'
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.freshness.outputs.run == 'true' }}
         run: pip install -r requirements.txt
 
       - name: Install Chromium for JavaScript-rendered menu
-        if: steps.timecheck.outputs.run == 'true'
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.freshness.outputs.run == 'true' }}
         run: python -m playwright install --with-deps chromium
 
       - name: Run menu scraper
-        if: steps.timecheck.outputs.run == 'true'
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.freshness.outputs.run == 'true' }}
         run: python scraper.py
 
       - name: Commit updated menu
-        if: steps.timecheck.outputs.run == 'true'
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.freshness.outputs.run == 'true' }}
         run: |
           git config user.name "Lunch Hub Bot"
           git config user.email "actions@github.com"
