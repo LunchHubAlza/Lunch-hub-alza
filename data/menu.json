@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T11:17:10.424427+01:00",
-  "updated_label": "14.12.2026 11:17",
-  "date": "14.12.2026",
+  "updated_at": "2026-12-15T11:25:53.274082+01:00",
+  "updated_label": "15.12.2026 11:25",
+  "date": "15.12.2026",
   "restaurants": [
     {
       "name": "V Domově",
@@ -11,7 +11,7 @@
           "title": "Polévka",
           "items": [
             {
-              "name": "0,33 l Fazolová s uzeným masem",
+              "name": "0,33 l Pórková s vejcem",
               "price": "45 Kč"
             }
           ]
@@ -20,7 +20,7 @@
           "title": "Menu s polévkou",
           "items": [
             {
-              "name": "150 g Segedínský guláš, houskový knedlík",
+              "name": "150 g Zapečené těstoviny s uzeným masem, okurka",
               "price": "169 Kč"
             }
           ]
@@ -29,27 +29,27 @@
           "title": "Denní menu",
           "items": [
             {
-              "name": "150 g Pražská hovězí pečeně, rýže",
+              "name": "150 g Pražská hovězí pečeně, houskový knedlík",
               "price": "182 Kč"
             },
             {
-              "name": "150 g Hovězí guláš, bramboráčky, cibulka",
+              "name": "200 g Záhorácký závitek, bramborový knedlík",
+              "price": "179 Kč"
+            },
+            {
+              "name": "150 g Jitrnicový prejt, kysané zelí, brambor",
+              "price": "172 Kč"
+            },
+            {
+              "name": "200 g Smažené pštrosí vejce, bramborová kaše, okurka",
+              "price": "179 Kč"
+            },
+            {
+              "name": "150 g Katův šleh v bramboráku",
               "price": "185 Kč"
             },
             {
-              "name": "150 g Pečená vepřová plec, zelí, bramborový knedlík",
-              "price": "179 Kč"
-            },
-            {
-              "name": "200 g Pštrosí vejce, bramborová kaše, okurka",
-              "price": "179 Kč"
-            },
-            {
-              "name": "150 g Kuřecí smetanové kari nudličky, krokety",
-              "price": "182 Kč"
-            },
-            {
-              "name": "150 g Smažený květák, brambor, tatarka",
+              "name": "200 g Bašta domeček, zelí, mix knedlík",
               "price": "179 Kč"
             }
           ]
@@ -93,27 +93,32 @@
       "url": "https://podparou.eu/denni-menu/",
       "sections": [
         {
+          "title": "Polévky",
+          "items": [
+            {
+              "name": "Drůbeží vývar s masem, zeleninou a bylinkovým kapáním",
+              "price": "45 Kč"
+            }
+          ]
+        },
+        {
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "Bramboračka",
-              "price": "45 Kč"
+              "name": "Grilovaný hovězí flank steak s karotkovým pyré, dušeným pórkem a rozmarýnovým bramborem",
+              "price": "205 Kč"
             },
             {
-              "name": "Marinovaný steak z krkovice s tymiánovou omáčkou, hranolky a salátkem",
-              "price": "195 Kč"
-            },
-            {
-              "name": "Kuřecí roláda se slaninou, listovým špenátem a bramborovou kaší",
+              "name": "Kousky vepřové krkovice pečené s čerstvými bylinkami v dijonské omáčce se šunkou, paprikou, žampiony a dušenou rýží",
               "price": "189 Kč"
             },
             {
-              "name": "Kachní játra na cibulce s pancettou, šalvějí a dušenou rýží",
+              "name": "Lasagne s kuřecím masem listovým špenátem a smetanovým bešamelem",
               "price": "189 Kč"
             },
             {
-              "name": "Bramborové noky s vepřovou panenkou, chilli papričkami, bazalkovým pestem a mozzarellou",
-              "price": "189 Kč / 159 Kč (vegetariánská varianta)"
+              "name": "Halušky s brynzou, restovanou slaninou a mladou cibulkou",
+              "price": "189 Kč"
             },
             {
               "name": "Caesar salát s kuřecím masem, krutony, ančovičkovým dresinkem a parmezánem",
@@ -144,27 +149,32 @@
       "url": "http://www.restauracehamburg.cz/",
       "sections": [
         {
+          "title": "Polévky",
+          "items": [
+            {
+              "name": "Gulášová",
+              "price": "45 Kč"
+            }
+          ]
+        },
+        {
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "Boršč s kapkou zakysané smetany",
-              "price": "45 Kč"
-            },
-            {
-              "name": "Krůtí steak s baby karotkou na másle, šťouchané brambory s mladou cibulkou, česnekový dip",
-              "price": "192 Kč"
-            },
-            {
-              "name": "Špecle se sýrovou omáčkou a kuřecím masem zdobené restovanou slaninkou",
+              "name": "Kuřecí mini řízečky podávaný s bramborovou kaší, kyselá okurka",
               "price": "188 Kč"
             },
             {
-              "name": "Smažené masové karbanátky plněné nivou podávané s bramborovou kaší, pikantní dip",
+              "name": "Květák v parmazánovém těstíčku, vařené brambory, domácí tatarská omáčka",
               "price": "188 Kč"
             },
             {
-              "name": "Vepřová krkovička 200g zapečená slaninou a čedarem, smažené americké brambory, malý rajčatový salátek s jarní cibulkou",
-              "price": "198 Kč"
+              "name": "Grilovaná vepřová játra na cibulce, smažené hranolky, domácí tatarská omáčka",
+              "price": "186 Kč"
+            },
+            {
+              "name": "Hovězí kostky na houbách s rýží nebo houskovými knedlíky",
+              "price": "194 Kč"
             }
           ]
         },
@@ -198,8 +208,8 @@
               "price": "49 Kč"
             },
             {
-              "name": "HRACHOVÁ S KLOBÁSOU",
-              "price": "49 Kč"
+              "name": "FRANKFURTSKÁ S PÁRKEM A BRAMBOREM (podáváme s pečivem)",
+              "price": "55 Kč"
             }
           ]
         },
@@ -207,8 +217,8 @@
           "title": "Zvýhodněné menu 1",
           "items": [
             {
-              "name": "POLÉVKA DLE VÝBĚRU DANČÍ GULÁŠ NA JALOVCI, HOUSKOVÝ KNEDLÍK/BRAMBORÁKOVÉ KROKETY 0,2 l - TOČENÁ LIMONÁDA",
-              "price": "225 Kč"
+              "name": "POLÉVKA DLE VÝBĚRU HOLANDSKÝ ŘÍZEK SE SÝREM GOUDA, BRAMBOROVÁ KAŠE, SALÁTEK COLESLAW 0,2 l - TOČENÁ LIMONÁDA",
+              "price": "220 Kč"
             }
           ]
         },
@@ -216,11 +226,7 @@
           "title": "Zvýhodněné menu 2",
           "items": [
             {
-              "name": "POLÉVKA DLE VÝBĚRU KUŘECÍ STEAK, GORGONZOLOVÁ OMÁČKA, TRHANÉ LISTY SALÁTŮ S PESTEM, PEČENÉ BRAMBORY GRENAILLE/JASMÍNOVÁ RÝŽE",
-              "price": "225 Kč"
-            },
-            {
-              "name": "0,2 l - TOČENÁ LIMONÁDA",
+              "name": "POLÉVKA DLE VÝBĚRU ŠPANĚLSKÝ PTÁČEK Z HOVĚZÍ ROŠTĚNÉ, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK 0,2 l - TOČENÁ LIMONÁDA",
               "price": "235 Kč"
             }
           ]
@@ -229,26 +235,26 @@
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "DANČÍ GULÁŠ NA JALOVCI, HOUSKOVÝ KNEDLÍK/BRAMBORÁKOVÉ KROKETY",
-              "price": "195 Kč"
+              "name": "HOLANDSKÝ ŘÍZEK SE SÝREM GOUDA, BRAMBOROVÁ KAŠE, SALÁTEK COLESLAW",
+              "price": "190 Kč"
             },
             {
-              "name": "KUŘECÍ STEAK, GORGONZOLOVÁ OMÁČKA, TRHANÉ LISTY SALÁTŮ S PESTEM, PEČENÉ BRAMBORY GRENAILLE/JASMÍNOVÁ RÝŽE",
-              "price": "195 Kč"
+              "name": "ŠPANĚLSKÝ PTÁČEK Z HOVĚZÍ ROŠTĚNÉ, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
+              "price": "205 Kč"
             },
             {
-              "name": "KRŮTÍ VÝPEČKY NA ROZMARÝNU, ČERVENÉ ZELÍ, VARIACE BRAMBOROVÉHO A HOUSKOVÉHO KNEDLÍKU",
-              "price": "195 Kč"
+              "name": "GRILOVANÁ FILÍROVANÁ VEPŘOVÁ PANENKA, ŠPENÁTOVÉ NOKY, SÝR PARMAZÁNOVÉHO TYPU",
+              "price": "200 Kč"
             },
             {
-              "name": "FARMÁŘSKÝ SALÁT S GRILOVANÝM KACHNÍM PRSEM (trhané listy salátů, pečené brambory, hrášek, baby mrkev, medový dresink)",
-              "price": "195 Kč"
+              "name": "KOUSKY KUŘECÍCH PRSOU NA PAPRICE, HOUSKOVÝ KNEDLÍK/KOLÍNKA",
+              "price": "190 Kč"
             }
           ]
         }
       ],
       "ok": true,
-      "status": "Menu načteno (9 položek)",
+      "status": "Menu načteno (8 položek)",
       "error": ""
     },
     {
@@ -259,7 +265,7 @@
           "title": "Polévky",
           "items": [
             {
-              "name": "Krém ze zauzeného pórku - denní polévka s totopos",
+              "name": "Tomatová polévka - denní polévka s fazolemi pinto a sýrem",
               "price": "49 Kč"
             },
             {
@@ -272,7 +278,7 @@
           "title": "Ceviche bar",
           "items": [
             {
-              "name": "Aquachile negro s krevetami, okurkou, avokádem a hruškou",
+              "name": "Salát z pečené kukuřice s trhaným kuřecím masem a koriandrovou majonézou s totopos",
               "price": "158 Kč"
             }
           ]
@@ -281,7 +287,7 @@
           "title": "Taco station",
           "items": [
             {
-              "name": "Burrito s chilli con carne, rýží, salsa verde, curtido salát",
+              "name": "4ks taco s krevetami v chipotle omáčce a pyré z černých fazolí little gem a nakládaná červená cibule",
               "price": "168 Kč"
             }
           ]
@@ -290,15 +296,15 @@
           "title": "Comida Corrida",
           "items": [
             {
-              "name": "Zauzená krůtí prsa s červeným mole",
+              "name": "Gratinované kuřecí Fajitas s paprikou a červenou cibulí, sýr",
               "price": "178 Kč"
             },
             {
-              "name": "Masové kuličky v kokosové omáčce",
+              "name": "Charro Beans - dušené hovězí s fazolemi a chorizem",
               "price": "178 Kč"
             },
             {
-              "name": "Smažené bramborové krokety s chipotle salsa z uzených rajčat (veg)",
+              "name": "Zeleninové Casserole zapečené sýrem cheddar (veg)",
               "price": "178 Kč"
             }
           ]
@@ -307,7 +313,7 @@
           "title": "Specialita dne",
           "items": [
             {
-              "name": "Dušené hovězí Rancheros- paprika, jalapenos, brambory, kukuřičná polenta a grilovaná kukuřice",
+              "name": "Grilovaná vepřová kotleta se salsou tatemada, brambora pečené ve slupce se sýrovou omáčkou a jalapeňo, pečená cuketa",
               "price": "228 Kč"
             }
           ]
@@ -325,7 +331,7 @@
           "title": "Polévka",
           "items": [
             {
-              "name": "Bramboračka",
+              "name": "Kuřecí vývar s nudlemi a zeleninou",
               "price": "55 Kč / 65 Kč"
             }
           ]
@@ -338,23 +344,23 @@
               "price": "205 Kč"
             },
             {
-              "name": "Smažený květák, vařené brambory, tatarská omáčka",
-              "price": "179 Kč"
-            },
-            {
               "name": "Kachní stehno, bramborový knedlík, červené zelí",
               "price": "205 Kč"
             },
             {
-              "name": "Segedínský guláš, houskový knedlík",
-              "price": "193 Kč"
-            },
-            {
               "name": "Krůtí karbanátek, bramborová kaše, coleslaw",
-              "price": "191 Kč"
+              "price": "189 Kč"
             },
             {
-              "name": "Pappardelle s vepřovým masem, zeleninou, parmazánem a rukolou",
+              "name": "Quesadilla s trhaným kuřecím masem, zeleninou, čedarem, chilli majonézou, zakysanou smetanou a salátkem",
+              "price": "186 Kč"
+            },
+            {
+              "name": "Francouzské brambory, kyselé okurky",
+              "price": "179 Kč"
+            },
+            {
+              "name": "Koprová omáčka, grenaille, sázené vejce",
               "price": "188 Kč"
             }
           ]
