@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T10:37:41.246338+01:00",
-  "updated_label": "16.12.2026 10:37",
+  "updated_at": "2026-12-16T10:54:29.097918+01:00",
+  "updated_label": "16.12.2026 10:54",
   "date": "16.12.2026",
   "restaurants": [
     {
@@ -91,10 +91,53 @@
     {
       "name": "Pod Párou",
       "url": "https://podparou.eu/denni-menu/",
-      "sections": [],
-      "ok": false,
-      "status": "Načtení menu se nezdařilo",
-      "error": "RuntimeError: https://podparou.eu/denni-menu/ (pokus 1/1): ValueError: Web vrátil prázdnou nebo neúplnou stránku (183 znaků)"
+      "sections": [
+        {
+          "title": "Hlavní jídla",
+          "items": [
+            {
+              "name": "Brokolicová s máslovými krutóny",
+              "price": "45 Kč"
+            },
+            {
+              "name": "Kuřecí steak se slaninou, camembertem, šťouchaným bramborem a salátkem",
+              "price": "195 Kč"
+            },
+            {
+              "name": "Ragú z hovězí kýty na divoko s kořenovou zeleninou a dušenou rýží",
+              "price": "195 Kč"
+            },
+            {
+              "name": "Šunka od kosti s bramborovou kaší a okurkou",
+              "price": "189 Kč"
+            },
+            {
+              "name": "Špagety Aglio Olio s čerstvou chilli papričkou, česnekem a parmezánem",
+              "price": "189 Kč"
+            },
+            {
+              "name": "Míchaný zeleninový salát s grilovanými filátky ze pstruha a limetkovým dresinkem",
+              "price": "195 Kč / 165 Kč (vegetariánská varianta)"
+            },
+            {
+              "name": "Specialita dne: Kuřecí prso s hříbkovým risottem, rukolou a tymiánovou omáčkou 1,7,12 180g",
+              "price": "289 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Dezerty",
+          "items": [
+            {
+              "name": "Dorty dle nabídky",
+              "price": "99 Kč"
+            }
+          ]
+        }
+      ],
+      "ok": true,
+      "status": "Menu načteno (8 položek)",
+      "error": ""
     },
     {
       "name": "Hamburg",
