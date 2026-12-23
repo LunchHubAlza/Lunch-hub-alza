@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T10:52:30.519857+01:00",
-  "updated_label": "22.12.2026 10:52",
-  "date": "22.12.2026",
+  "updated_at": "2026-12-23T10:33:04.069965+01:00",
+  "updated_label": "23.12.2026 10:33",
+  "date": "23.12.2026",
   "restaurants": [
     {
       "name": "V Domově",
@@ -13,10 +13,6 @@
             {
               "name": "0,3 l Česnečka s opečeným chlebem",
               "price": "45 Kč"
-            },
-            {
-              "name": "0,3 l Gulášová",
-              "price": "45 Kč"
             }
           ]
         },
@@ -24,7 +20,7 @@
           "title": "Menu s polévkou",
           "items": [
             {
-              "name": "150 g Maďarský vepřový guláš, houskový knedlík",
+              "name": "150 g Špekové knedlíky, zelí, smažená cibulka",
               "price": "169 Kč"
             }
           ]
@@ -33,19 +29,23 @@
           "title": "Denní menu",
           "items": [
             {
-              "name": "200 g Španělský ptáček, rýže",
-              "price": "195 Kč"
-            },
-            {
-              "name": "150 g Katův šleh, bramboráčky",
-              "price": "185 Kč"
-            },
-            {
-              "name": "150 g Pečené vepřové koleno, dušené zelí, houskový knedlík",
+              "name": "150 g Chalupářský vepřový guláš, bramboráčky",
               "price": "175 Kč"
             },
             {
-              "name": "270 g Borůvkové knedlíky, tvaroh, cukr, šlehačka",
+              "name": "200 g Bašta Domeček, zelí, mix knedlík",
+              "price": "179 Kč"
+            },
+            {
+              "name": "200 g Medailonky z panenky, pepřová omáčka, opečený brambor",
+              "price": "199 Kč"
+            },
+            {
+              "name": "3 ks Plněné bramborové knedlíky uzeným masem, špenát, cibulka",
+              "price": "172 Kč"
+            },
+            {
+              "name": "3 ks Borůvkové knedlíky, tvaroh, máslo, cukr",
               "price": "157 Kč"
             }
           ]
@@ -97,23 +97,28 @@
       "url": "http://www.restauracehamburg.cz/",
       "sections": [
         {
+          "title": "Polévky",
+          "items": [
+            {
+              "name": "Hovězí vývar s masem, zeleninou a nudlemi",
+              "price": "45 Kč"
+            }
+          ]
+        },
+        {
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "Čočková s restovanou šunkou od kosti",
-              "price": "45 Kč"
-            },
-            {
-              "name": "Kuřecí prsíčko s jemnou houbovo-smetanovou omáčkou, šťouchané brambory s cibulkou",
+              "name": "Kuřecí medailonky v bylinkovo-parmazánovém těstíčku, bramborová kaše, česnekový dip",
               "price": "188 Kč"
             },
             {
-              "name": "Smažené mix řízky ( kuřecí v cornflaces a vepřový v sezamové strouhance ) bramborová kaše, malý rajčatový salátek",
+              "name": "Noky s gorgonzolou a s grilovanými kousky vepřové panenky- smetana, parmazán",
               "price": "195 Kč"
             },
             {
-              "name": "Konfitované kachní stehýnko , červené zelí, bramborové knedlíky",
-              "price": "215 Kč"
+              "name": "Čevabčiči, vařené brambory, hořčice, cibulka",
+              "price": "188 Kč"
             }
           ]
         },
@@ -143,6 +148,10 @@
               "price": "49 Kč"
             },
             {
+              "name": "BUŘTGULÁŠOVÁ S BRAMBOREM (podáváme s pečivem)",
+              "price": "55 Kč"
+            },
+            {
               "name": "KULAJDA S VEJCEM, BRAMBOREM A HOUBAMI, KOPR",
               "price": "49 Kč"
             }
@@ -153,7 +162,7 @@
           "items": [
             {
               "name": "POLÉVKA DLE VÝBĚRU HOLANDSKÝ ŘÍZEK SE SÝREM GOUDA, BRAMBOROVÁ KAŠE, OKURKOVÝ SALÁTEK 0,2 l - TOČENÁ LIMONÁDA",
-              "price": "235 Kč"
+              "price": "220 Kč"
             }
           ]
         },
@@ -162,7 +171,7 @@
           "items": [
             {
               "name": "POLÉVKA DLE VÝBĚRU ŠPANĚLSKÝ PTÁČEK Z HOVĚZÍ ROŠTĚNÉ, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK 0,2 l - TOČENÁ LIMONÁDA",
-              "price": "220 Kč"
+              "price": "235 Kč"
             }
           ]
         },
@@ -170,7 +179,7 @@
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "HOLANDSKÝ ŘÍZEK SE SÝREM GOUDA, BRAMBOROVÁ KAŠE, OKURKOVÝ SALÁTEK",
+              "name": "HOLANDSKÝ ŘÍZEK SE SÝREM GOUDA, BRAMBOROVÁ KAŠE, RAJČATOVÝ SALÁTEK",
               "price": "190 Kč"
             },
             {
@@ -178,22 +187,22 @@
               "price": "205 Kč"
             },
             {
-              "name": "KUŘECÍ MEDAILONKY, SÝROVÁ OMÁČKA, BRAMBOROVÉ KROKETY",
-              "price": "195 Kč"
+              "name": "SEKANÁ PEČENĚ, BRAMBOROVÁ KAŠE, RAJČATOVÝ SALÁTEK",
+              "price": "190 Kč"
             },
             {
-              "name": "SMAŽENÝ SÝR, HRANOLKY, TATARSKÁ OMÁČKA, OKURKOVÝ SALÁTEK",
+              "name": "SMAŽENÝ SÝR, HRANOLKY, TATARSKÁ OMÁČKA, RAJČATOVÝ SALÁTEK",
               "price": "205 Kč"
             },
             {
-              "name": "SMAŽENÝ KUŘECÍ ŘÍZEK, PEČENÝ BRAMBOR, CITRON, OKURKOVÝ SALÁTEK",
+              "name": "SMAŽENÝ KUŘECÍ ŘÍZEK, PEČENÝ BRAMBOR, CITRON, RAJČATOVÝ SALÁTEK",
               "price": "205 Kč"
             }
           ]
         }
       ],
       "ok": true,
-      "status": "Menu načteno (9 položek)",
+      "status": "Menu načteno (10 položek)",
       "error": ""
     },
     {
@@ -212,7 +221,7 @@
           "title": "Polévka",
           "items": [
             {
-              "name": "Kulajda",
+              "name": "Čočková",
               "price": "55 Kč / 65 Kč"
             }
           ]
@@ -225,24 +234,24 @@
               "price": "205 Kč"
             },
             {
-              "name": "Vepřový guláš, kolínka",
-              "price": "188 Kč"
+              "name": "Kuřecí na kari se zeleninou, pita",
+              "price": "189 Kč"
             },
             {
-              "name": "Rajská omáčka s hovězím masem, houskový knedlík",
+              "name": "Hovězí Stroganoff, rýže",
               "price": "193 Kč"
             },
             {
-              "name": "Sýrová quesadilla, salátek, zakysaná smetana, kukuřičný klas",
+              "name": "Grilovaná vepřová panenka, lesní omáčka, šťouchané brambory, salátek",
+              "price": "198 Kč"
+            },
+            {
+              "name": "Zapečené těstoviny s uzeným masem a kyselými okurkami",
+              "price": "185 Kč"
+            },
+            {
+              "name": "Obalovaný květák, brambory, tatarská omáčka",
               "price": "179 Kč"
-            },
-            {
-              "name": "Farfalle s trhaným kuřecím masem, zeleninou, houbami, parmazánem a rukolou",
-              "price": "186 Kč"
-            },
-            {
-              "name": "Kachní prsa, hořčičná omáčka, šťouchané brambory, salátek",
-              "price": "205 Kč"
             }
           ]
         }
