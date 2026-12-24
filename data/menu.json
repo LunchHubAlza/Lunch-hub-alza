@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T10:52:37.675477+01:00",
-  "updated_label": "23.12.2026 10:52",
-  "date": "23.12.2026",
+  "updated_at": "2026-12-24T10:33:51.190056+01:00",
+  "updated_label": "24.12.2026 10:33",
+  "date": "24.12.2026",
   "restaurants": [
     {
       "name": "V Domově",
@@ -95,46 +95,10 @@
     {
       "name": "Hamburg",
       "url": "http://www.restauracehamburg.cz/",
-      "sections": [
-        {
-          "title": "Polévky",
-          "items": [
-            {
-              "name": "Hovězí vývar s masem, zeleninou a nudlemi",
-              "price": "45 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Hlavní jídla",
-          "items": [
-            {
-              "name": "Kuřecí medailonky v bylinkovo-parmazánovém těstíčku, bramborová kaše, česnekový dip",
-              "price": "188 Kč"
-            },
-            {
-              "name": "Noky s gorgonzolou a s grilovanými kousky vepřové panenky- smetana, parmazán",
-              "price": "195 Kč"
-            },
-            {
-              "name": "Čevabčiči, vařené brambory, hořčice, cibulka",
-              "price": "188 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Týdenní nabídka",
-          "items": [
-            {
-              "name": "Burger s grilovaným farmářským sýrem Halloumi - karamelizovaná cibulka, červená řepa, čerstvý baby špenát, bylinkový dip - smažené hranolky a domácí tatarka",
-              "price": "218 Kč"
-            }
-          ]
-        }
-      ],
-      "ok": true,
-      "status": "Menu načteno (5 položek)",
-      "error": ""
+      "sections": [],
+      "ok": false,
+      "status": "Načtení menu se nezdařilo",
+      "error": "ValueError: Na hlavní stránce Hamburg nebyly nalezeny řádky dnešního menu s cenou"
     },
     {
       "name": "U Holiše",
@@ -211,7 +175,7 @@
       "sections": [],
       "ok": false,
       "status": "Načtení menu se nezdařilo",
-      "error": "ValueError: Z poledního menu Mexické se nepodařilo získat žádná jídla s cenou"
+      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: HTTP 403, text='www.mexickaholesovice.cz Přístup dočasně zablokován Vaše IP adresa byla dočasně zablokována kvůli podezřelé aktivitě, která vypadala jako útok. Blokace se během několika hodin sama zruší. Pokud si myslíte, že k zablokování došlo neprávem, kontaktujte prosím podporu na info@shoptet.cz a uveďte údaje níže. Údaje pro podporu: IP 48.217.61.1 · www.mexi'; https://mexickaholesovice.cz/: HTTP 403,"
     },
     {
       "name": "Čtyrka",
