@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T10:53:45.793606+01:00",
-  "updated_label": "24.12.2026 10:53",
-  "date": "24.12.2026",
+  "updated_at": "2026-12-25T10:31:13.711991+01:00",
+  "updated_label": "25.12.2026 10:31",
+  "date": "25.12.2026",
   "restaurants": [
     {
       "name": "V Domově",
@@ -175,7 +175,7 @@
       "sections": [],
       "ok": false,
       "status": "Načtení menu se nezdařilo",
-      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: HTTP 403, text='www.mexickaholesovice.cz Přístup dočasně zablokován Vaše IP adresa byla dočasně zablokována kvůli podezřelé aktivitě, která vypadala jako útok. Blokace se během několika hodin sama zruší. Pokud si myslíte, že k zablokování došlo neprávem, kontaktujte prosím podporu na info@shoptet.cz a uveďte údaje níže. Údaje pro podporu: IP 3.42.157.172 · www.mex'; https://mexickaholesovice.cz/: HTTP 403,"
+      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: HTTP 403, text='www.mexickaholesovice.cz Přístup dočasně zablokován Vaše IP adresa byla dočasně zablokována kvůli podezřelé aktivitě, která vypadala jako útok. Blokace se během několika hodin sama zruší. Pokud si myslíte, že k zablokování došlo neprávem, kontaktujte prosím podporu na info@shoptet.cz a uveďte údaje níže. Údaje pro podporu: IP 3.41.210.121 · www.mex'; https://mexickaholesovice.cz/: HTTP 403,"
     },
     {
       "name": "Čtyrka",
