@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T10:49:21.289691+01:00",
-  "updated_label": "25.12.2026 10:49",
-  "date": "25.12.2026",
+  "updated_at": "2026-12-28T10:42:18.163268+01:00",
+  "updated_label": "28.12.2026 10:42",
+  "date": "28.12.2026",
   "restaurants": [
     {
       "name": "V Domově",
@@ -11,7 +11,7 @@
           "title": "Polévka",
           "items": [
             {
-              "name": "0,3 l Česnečka s opečeným chlebem",
+              "name": "0,3 l Slepičí vývar s masem a nudlemi",
               "price": "45 Kč"
             }
           ]
@@ -20,7 +20,7 @@
           "title": "Menu s polévkou",
           "items": [
             {
-              "name": "150 g Špekové knedlíky, zelí, smažená cibulka",
+              "name": "150 g Kapustové karbanátky, vařený brambor",
               "price": "169 Kč"
             }
           ]
@@ -29,23 +29,23 @@
           "title": "Denní menu",
           "items": [
             {
-              "name": "150 g Chalupářský vepřový guláš, bramboráčky",
-              "price": "175 Kč"
+              "name": "150 g Hovězí pečeně na slanině, jasmínová rýže",
+              "price": "182 Kč"
             },
             {
-              "name": "200 g Bašta Domeček, zelí, mix knedlík",
+              "name": "150 g Pečený vepřový bůček, špenát, bramborový knedlík",
               "price": "179 Kč"
             },
             {
-              "name": "200 g Medailonky z panenky, pepřová omáčka, opečený brambor",
+              "name": "200 g Vepřový steak na grilu, pepřová omáčka, opečený brambor",
               "price": "199 Kč"
             },
             {
-              "name": "3 ks Plněné bramborové knedlíky uzeným masem, špenát, cibulka",
-              "price": "172 Kč"
+              "name": "150 g Špekové knedlíky, dušené zelí, smažená cibulka",
+              "price": "165 Kč"
             },
             {
-              "name": "3 ks Borůvkové knedlíky, tvaroh, máslo, cukr",
+              "name": "270 g Ovocné kynuté knedlíky, tvaroh, máslo, cukr",
               "price": "157 Kč"
             }
           ]
@@ -95,10 +95,46 @@
     {
       "name": "Hamburg",
       "url": "http://www.restauracehamburg.cz/",
-      "sections": [],
-      "ok": false,
-      "status": "Načtení menu se nezdařilo",
-      "error": "ValueError: Na hlavní stránce Hamburg nebyly nalezeny řádky dnešního menu s cenou"
+      "sections": [
+        {
+          "title": "Polévky",
+          "items": [
+            {
+              "name": "Kuřecí vývar s masem, zeleninou, nudlemi",
+              "price": "45 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Hlavní jídla",
+          "items": [
+            {
+              "name": "Kuřecí medailonky s jemnou peřovou omáčkou se smetanou, šťouchané brambory s jarní cibulkou",
+              "price": "188 Kč"
+            },
+            {
+              "name": "Orecchiette s tomatovou salzou, bazalkou a čerstvou Burratou",
+              "price": "188 Kč"
+            },
+            {
+              "name": "Burger s trhaným hovězím masem, karamelizovaná cibulka, BBQ, salát - smažené hranolky a domácí tatarská omáčka",
+              "price": "218 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Týdenní nabídka",
+          "items": [
+            {
+              "name": "Quesadilla s kuřecím masem- čedar, eidam, barevná paprika, šalotka - podávaná na směsi míchaných salátů, zakysaná smetana",
+              "price": "196 Kč"
+            }
+          ]
+        }
+      ],
+      "ok": true,
+      "status": "Menu načteno (5 položek)",
+      "error": ""
     },
     {
       "name": "U Holiše",
@@ -172,49 +208,111 @@
     {
       "name": "Mexická Holešovice",
       "url": "https://www.mexickaholesovice.cz/",
-      "sections": [],
-      "ok": false,
-      "status": "Načtení menu se nezdařilo",
-      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.mexickaholesovice.cz/\", waiting until \"domcontentloaded\"\n; https://mexickaholesovice.cz/: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mexickaholesovice.cz/\", waiting until \"domcontentloaded\"\n"
+      "sections": [
+        {
+          "title": "Polévky",
+          "items": [
+            {
+              "name": "Sopa de Ajo – denní polévka krémová česneková polévka, pražená kukuřice",
+              "price": "49 Kč"
+            },
+            {
+              "name": "Sopa de Res – týdenní polévka hovězí vývar, trhané hovězí maso, fazole, batáty, jalapenos a okurka",
+              "price": "49 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Ceviche bar",
+          "items": [
+            {
+              "name": "Aguachile z tygřích krevet, tygří mléko s tequillou, meloun, jicama a kukuřičné totopos",
+              "price": "158 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Taco station",
+          "items": [
+            {
+              "name": "Pšeničná torta, vepřové al pastor s grilovaným ananasem, salsa s jalapeno, guacamole, nakládaná červená cibule a salát z pečených rajčat",
+              "price": "168 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Comida Corrida",
+          "items": [
+            {
+              "name": "Feijoada – brazilské ragú z černých fazolí s chorizem a třemi druhy masa",
+              "price": "178 Kč"
+            },
+            {
+              "name": "Pavo al limón – krůtí stehna s citronovou omáčkou a marinovanou paprikou",
+              "price": "178 Kč"
+            },
+            {
+              "name": "Pečený květák, sladká brambora a řepa s mole poblano a dýňovými semínky (veg)",
+              "price": "178 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Specialita dne",
+          "items": [
+            {
+              "name": "Smažený sekaný řízek s vepřovým masem, čedarem, pipian rojo , šťouchané brambory s jarní cibulkou a římským kmínem",
+              "price": "228 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Dezert týdne",
+          "items": [
+            {
+              "name": "Bavareza z mučenky s mandlemi",
+              "price": "58 Kč"
+            }
+          ]
+        }
+      ],
+      "ok": true,
+      "status": "Menu načteno (9 položek)",
+      "error": ""
     },
     {
       "name": "Čtyrka",
       "url": "https://www.ctyr-ka.cz/",
       "sections": [
         {
-          "title": "Polévka",
-          "items": [
-            {
-              "name": "Čočková",
-              "price": "55 Kč / 65 Kč"
-            }
-          ]
-        },
-        {
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "Náš burger, hovězí krk, křehká slanina, čedar, rajče, okurka, salát, chilli majonéza, hranolky",
+              "name": "Slepičí vývar — 55 /",
+              "price": "65 Kč"
+            },
+            {
+              "name": "Náš burger —",
               "price": "205 Kč"
             },
             {
-              "name": "Kuřecí na kari se zeleninou, pita",
-              "price": "189 Kč"
-            },
-            {
-              "name": "Hovězí Stroganoff, rýže",
+              "name": "Hovězí krk, křehká slanina, čedar, rajče, okurka, salát, chilli majonéza, hranolky Hovězí guláš, houskový knedlík, křen —",
               "price": "193 Kč"
             },
             {
-              "name": "Grilovaná vepřová panenka, lesní omáčka, šťouchané brambory, salátek",
+              "name": "Kuřecí supreme, houbová omáčka, pečené brambůrky —",
+              "price": "195 Kč"
+            },
+            {
+              "name": "Míchaný listový salát s grilovaným kachním prsíčkem a hroznovým vínem —",
+              "price": "205 Kč"
+            },
+            {
+              "name": "Pappardelle s krevetami, grilovanou cuketou, česnekem, rukolou a parmazánem —",
               "price": "198 Kč"
             },
             {
-              "name": "Zapečené těstoviny s uzeným masem a kyselými okurkami",
-              "price": "185 Kč"
-            },
-            {
-              "name": "Obalovaný květák, brambory, tatarská omáčka",
+              "name": "Halušky s brynzou a křupavou cibulkou —",
               "price": "179 Kč"
             }
           ]
