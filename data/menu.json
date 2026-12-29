@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T11:00:33.679918+01:00",
-  "updated_label": "28.12.2026 11:00",
-  "date": "28.12.2026",
+  "updated_at": "2026-12-29T17:49:07.202679+01:00",
+  "updated_label": "29.12.2026 17:49",
+  "date": "29.12.2026",
   "restaurants": [
     {
       "name": "V Domově",
@@ -20,7 +20,7 @@
           "title": "Menu s polévkou",
           "items": [
             {
-              "name": "150 g Kapustové karbanátky, vařený brambor",
+              "name": "150 g Srbské vepřové rizoto, sypané sýrem, okurka",
               "price": "169 Kč"
             }
           ]
@@ -29,7 +29,7 @@
           "title": "Denní menu",
           "items": [
             {
-              "name": "150 g Hovězí pečeně na slanině, jasmínová rýže",
+              "name": "150 g Hovězí nudličky na česneku, špenát, mix.knedlík",
               "price": "182 Kč"
             },
             {
@@ -37,12 +37,12 @@
               "price": "179 Kč"
             },
             {
-              "name": "200 g Vepřový steak na grilu, pepřová omáčka, opečený brambor",
-              "price": "199 Kč"
+              "name": "150 g Pikantní kuřecí směs, bramboráčky",
+              "price": "185 Kč"
             },
             {
-              "name": "150 g Špekové knedlíky, dušené zelí, smažená cibulka",
-              "price": "165 Kč"
+              "name": "120 g Smažený hermelín, vařený brambor, tatarka",
+              "price": "185 Kč"
             },
             {
               "name": "270 g Ovocné kynuté knedlíky, tvaroh, máslo, cukr",
@@ -97,28 +97,23 @@
       "url": "http://www.restauracehamburg.cz/",
       "sections": [
         {
-          "title": "Polévky",
-          "items": [
-            {
-              "name": "Kuřecí vývar s masem, zeleninou, nudlemi",
-              "price": "45 Kč"
-            }
-          ]
-        },
-        {
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "Kuřecí medailonky s jemnou peřovou omáčkou se smetanou, šťouchané brambory s jarní cibulkou",
+              "name": "Bramboračka",
+              "price": "45 Kč"
+            },
+            {
+              "name": "Mix medailonků z vepřového a kuřecího masa, grilovaná zelenina , pečené grenaille, silný demi glace",
+              "price": "192 Kč"
+            },
+            {
+              "name": "Halušky s pečeným trhaným kachním masem a bílým zelím, zdobeno restovanou cibulkou",
               "price": "188 Kč"
             },
             {
-              "name": "Orecchiette s tomatovou salzou, bazalkou a čerstvou Burratou",
-              "price": "188 Kč"
-            },
-            {
-              "name": "Burger s trhaným hovězím masem, karamelizovaná cibulka, BBQ, salát - smažené hranolky a domácí tatarská omáčka",
-              "price": "218 Kč"
+              "name": "Steak z norského lososa podávaný s bramborovou kaší a medovo-hořčicovou omáčkou",
+              "price": "208 Kč"
             }
           ]
         },
@@ -208,112 +203,50 @@
     {
       "name": "Mexická Holešovice",
       "url": "https://www.mexickaholesovice.cz/",
-      "sections": [
-        {
-          "title": "Polévky",
-          "items": [
-            {
-              "name": "Sopa de Ajo – denní polévka krémová česneková polévka, pražená kukuřice",
-              "price": "49 Kč"
-            },
-            {
-              "name": "Sopa de Res – týdenní polévka hovězí vývar, trhané hovězí maso, fazole, batáty, jalapenos a okurka",
-              "price": "49 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Ceviche bar",
-          "items": [
-            {
-              "name": "Aguachile z tygřích krevet, tygří mléko s tequillou, meloun, jicama a kukuřičné totopos",
-              "price": "158 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Taco station",
-          "items": [
-            {
-              "name": "Pšeničná torta, vepřové al pastor s grilovaným ananasem, salsa s jalapeno, guacamole, nakládaná červená cibule a salát z pečených rajčat",
-              "price": "168 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Comida Corrida",
-          "items": [
-            {
-              "name": "Feijoada – brazilské ragú z černých fazolí s chorizem a třemi druhy masa",
-              "price": "178 Kč"
-            },
-            {
-              "name": "Pavo al limón – krůtí stehna s citronovou omáčkou a marinovanou paprikou",
-              "price": "178 Kč"
-            },
-            {
-              "name": "Pečený květák, sladká brambora a řepa s mole poblano a dýňovými semínky (veg)",
-              "price": "178 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Specialita dne",
-          "items": [
-            {
-              "name": "Smažený sekaný řízek s vepřovým masem, čedarem, pipian rojo , šťouchané brambory s jarní cibulkou a římským kmínem",
-              "price": "228 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Dezert týdne",
-          "items": [
-            {
-              "name": "Bavareza z mučenky s mandlemi",
-              "price": "58 Kč"
-            }
-          ]
-        }
-      ],
-      "ok": true,
-      "status": "Menu načteno (9 položek)",
-      "error": ""
+      "sections": [],
+      "ok": false,
+      "status": "Načtení menu se nezdařilo",
+      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: HTTP 403, text='www.mexickaholesovice.cz Přístup dočasně zablokován Vaše IP adresa byla dočasně zablokována kvůli podezřelé aktivitě, která vypadala jako útok. Blokace se během několika hodin sama zruší. Pokud si myslíte, že k zablokování došlo neprávem, kontaktujte prosím podporu na info@shoptet.cz a uveďte údaje níže. Údaje pro podporu: IP 3.41.210.120 · www.mex'; https://mexickaholesovice.cz/: HTTP 403,"
     },
     {
       "name": "Čtyrka",
       "url": "https://www.ctyr-ka.cz/",
       "sections": [
         {
+          "title": "Polévka",
+          "items": [
+            {
+              "name": "Frankfurtská",
+              "price": "55 Kč / 65 Kč"
+            }
+          ]
+        },
+        {
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "Slepičí vývar — 55 /",
-              "price": "65 Kč"
-            },
-            {
-              "name": "Náš burger —",
+              "name": "Náš burger, Hovězí krk, křehká slanina, čedar, rajče, okurka, salát, chilli majonéza, hranolky",
               "price": "205 Kč"
             },
             {
-              "name": "Hovězí krk, křehká slanina, čedar, rajče, okurka, salát, chilli majonéza, hranolky Hovězí guláš, houskový knedlík, křen —",
-              "price": "193 Kč"
-            },
-            {
-              "name": "Kuřecí supreme, houbová omáčka, pečené brambůrky —",
-              "price": "195 Kč"
-            },
-            {
-              "name": "Míchaný listový salát s grilovaným kachním prsíčkem a hroznovým vínem —",
-              "price": "205 Kč"
-            },
-            {
-              "name": "Pappardelle s krevetami, grilovanou cuketou, česnekem, rukolou a parmazánem —",
+              "name": "Farfalle, uzený losos, pstruh, krevety, parmazán a rukola",
               "price": "198 Kč"
             },
             {
-              "name": "Halušky s brynzou a křupavou cibulkou —",
+              "name": "Koprovka, Grenaille, sázené vejce",
               "price": "179 Kč"
+            },
+            {
+              "name": "Vepřové po selsku, Variace zelí, smažená cibulka",
+              "price": "189 Kč"
+            },
+            {
+              "name": "Vepřový trhaný burger, salátek, rajče, čedar, chilli majonéza, cibulové kroužky",
+              "price": "191 Kč"
+            },
+            {
+              "name": "Kachní prso, Šťouchané brambory, hořčičná omáčka, salátek",
+              "price": "205 Kč"
             }
           ]
         }
