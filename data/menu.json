@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T17:49:07.202679+01:00",
-  "updated_label": "29.12.2026 17:49",
+  "updated_at": "2026-12-29T18:09:12.630163+01:00",
+  "updated_label": "29.12.2026 18:09",
   "date": "29.12.2026",
   "restaurants": [
     {
@@ -203,10 +203,77 @@
     {
       "name": "Mexická Holešovice",
       "url": "https://www.mexickaholesovice.cz/",
-      "sections": [],
-      "ok": false,
-      "status": "Načtení menu se nezdařilo",
-      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: HTTP 403, text='www.mexickaholesovice.cz Přístup dočasně zablokován Vaše IP adresa byla dočasně zablokována kvůli podezřelé aktivitě, která vypadala jako útok. Blokace se během několika hodin sama zruší. Pokud si myslíte, že k zablokování došlo neprávem, kontaktujte prosím podporu na info@shoptet.cz a uveďte údaje níže. Údaje pro podporu: IP 3.41.210.120 · www.mex'; https://mexickaholesovice.cz/: HTTP 403,"
+      "sections": [
+        {
+          "title": "Polévky",
+          "items": [
+            {
+              "name": "Locro de Papa con queso – denní polévka bramborová polévka se sýrem",
+              "price": "49 Kč"
+            },
+            {
+              "name": "Sopa de Res – týdenní polévka hovězí vývar, trhané hovězí maso, fazole, batáty, jalapenos a okurka",
+              "price": "49 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Ceviche bar",
+          "items": [
+            {
+              "name": "Pečené hovězí se salátem z dýně, avokáda a rajčat, salsa de la casa a kukuřičný chléb",
+              "price": "158 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Taco station",
+          "items": [
+            {
+              "name": "Buritto Asado de Puerco – tortila plněná dušeným vepřový masem, žlutá rýže s citronem, hlávkový salát, salsa verde",
+              "price": "168 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Comida Corrida",
+          "items": [
+            {
+              "name": "¼ Kuřete grilovaného s citronovo-koriandrovým máslem, chipotle salsa",
+              "price": "178 Kč"
+            },
+            {
+              "name": "Smažený sýr s pipián verde a ragú z čočky a cizrny (veg)",
+              "price": "178 Kč"
+            },
+            {
+              "name": "Hovězí ragú z mletého masa zapečené se sýrem a maniokem",
+              "price": "178 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Specialita dne",
+          "items": [
+            {
+              "name": "Brazilská moqueca s mořskými plody, kokosové mléko, olej dende, smažený lilek, dušená rýže s červenou čočkou a cizrnou",
+              "price": "228 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Dezert týdne",
+          "items": [
+            {
+              "name": "Bavareza z mučenky s mandlemi",
+              "price": "58 Kč"
+            }
+          ]
+        }
+      ],
+      "ok": true,
+      "status": "Menu načteno (9 položek)",
+      "error": ""
     },
     {
       "name": "Čtyrka",
