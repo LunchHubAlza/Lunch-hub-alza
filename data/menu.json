@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T17:57:06.793337+01:00",
-  "updated_label": "30.12.2026 17:57",
-  "date": "30.12.2026",
+  "updated_at": "2026-12-31T17:48:19.678798+01:00",
+  "updated_label": "31.12.2026 17:48",
+  "date": "31.12.2026",
   "restaurants": [
     {
       "name": "V Domově",
@@ -97,27 +97,22 @@
       "url": "http://www.restauracehamburg.cz/",
       "sections": [
         {
-          "title": "Polévky",
-          "items": [
-            {
-              "name": "Hovězí vývar s játrovou rýží, zeleninou a nudlemi",
-              "price": "45 Kč"
-            }
-          ]
-        },
-        {
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "Kuřecí prsíčko s kukuřicí na másle, pečené brambory a česnekový dip",
+              "name": "Husí kaldoun",
+              "price": "45 Kč"
+            },
+            {
+              "name": "Kuřecí medailonky podávané se smetanovými žampióny Portobello, šťouchané brambory s jarní cibulkou",
               "price": "188 Kč"
             },
             {
-              "name": "Tagliatelle s kuřecím masem, listovým špenátem, smetanou, česnekem a parmazánem",
-              "price": "186 Kč"
+              "name": "Noky s grilovanými kousky telecího Hangeru a hoblinky parmazánu - cherry rajčátka, černé olivy, olivový olej",
+              "price": "190 Kč"
             },
             {
-              "name": "Steak z vepřové krkovice, hráškové lusky na másle, sázené vejce, šťouchané brambory s mladou cibulkou",
+              "name": "Filírovaná vepřová panenka na grilu, restované fazolové lusky se slaninou, bramborové krokety",
               "price": "198 Kč"
             }
           ]
@@ -208,124 +203,18 @@
     {
       "name": "Mexická Holešovice",
       "url": "https://www.mexickaholesovice.cz/",
-      "sections": [
-        {
-          "title": "Polévky",
-          "items": [
-            {
-              "name": "Crema de cilantro – denní polévka krémová polévka s koriandrem a bramborami",
-              "price": "49 Kč"
-            },
-            {
-              "name": "Sopa de Res – týdenní polévka hovězí vývar, trhané hovězí maso, fazole, batáty, jalapenos a okurka",
-              "price": "49 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Ceviche bar",
-          "items": [
-            {
-              "name": "Ceviche z tresky, tygří mléko z tomatillos, palmová srdce, little gem a třešňová rajčata, totopos",
-              "price": "158 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Taco station",
-          "items": [
-            {
-              "name": "Quesadilla s hlívou ústřičnou a špenátovými listy, bílé fazole, salsa rojo cocida, rukola s hruškou (veg)",
-              "price": "168 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Comida Corrida",
-          "items": [
-            {
-              "name": "Kuřecí dušené v kokosovém kari z Bahia, olej dende, smažený maniok",
-              "price": "178 Kč"
-            },
-            {
-              "name": "Zauzená krůtí stehna, mole poblano, pečená dýně",
-              "price": "178 Kč"
-            },
-            {
-              "name": "Carne borracho – vepřové maso dušené na pivě s chipotle",
-              "price": "178 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Specialita dne",
-          "items": [
-            {
-              "name": "Churrasco de boi – pomalu grilovaná hovězí kližka, farofa a salsa chimichurri, pečené brambory s cuketou a dýní",
-              "price": "228 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Dezert týdne",
-          "items": [
-            {
-              "name": "Bavareza z mučenky s mandlemi",
-              "price": "58 Kč"
-            }
-          ]
-        }
-      ],
-      "ok": true,
-      "status": "Menu načteno (9 položek)",
-      "error": ""
+      "sections": [],
+      "ok": false,
+      "status": "Načtení menu se nezdařilo",
+      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: HTTP 200, text='Cookie consent Tento web používá soubory cookie. Dalším procházením tohoto webu vyjadřujete souhlas s jejich používáním.. Více informací zde. Nastavení Odmítnout Souhlasím Přejít na obsah AKCE O NÁS MENU GALERIE PRO DĚTI RECEPTY KARTA KONTAKTY +420 241 952 157English Rezervace NOCHE VIEJA 31/12 Po dobu obědů podáváme karafu vody nebo ledový čaj pas'; https://mexickaholesovice.cz/: HTTP 200,"
     },
     {
       "name": "Čtyrka",
       "url": "https://www.ctyr-ka.cz/",
-      "sections": [
-        {
-          "title": "Polévka",
-          "items": [
-            {
-              "name": "Čočková",
-              "price": "55 Kč / 65 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Hlavní jídla",
-          "items": [
-            {
-              "name": "Náš burger, Hovězí krk, křehká slanina, čedar, rajče, okurka, salát, chilli majonéza, hranolky",
-              "price": "205 Kč"
-            },
-            {
-              "name": "Vepřové ragú na červeném víně, Se zeleninou, bramborová kaše",
-              "price": "191 Kč"
-            },
-            {
-              "name": "Hovězí Stroganoff, Rýže",
-              "price": "198 Kč"
-            },
-            {
-              "name": "Tortilla s trhaným kuřecím masem, Mozzarella, rajčata, čedar, chilli majonéza, čerstvý koriandr, kukuřice, jalapeños, zakysaná smetana, salátek",
-              "price": "189 Kč"
-            },
-            {
-              "name": "Míchaný salát s vepřovou panenkou, Sslanina, vejce, olivy, krutony, paprika, okurky, rajčata a parmazán",
-              "price": "192 Kč"
-            },
-            {
-              "name": "Smetanové rizoto, Červená paprika, gorgonzola, parmazán, rukola a vlašské ořechy / 7",
-              "price": "195 Kč"
-            }
-          ]
-        }
-      ],
-      "ok": true,
-      "status": "Menu načteno (7 položek)",
-      "error": ""
+      "sections": [],
+      "ok": false,
+      "status": "Načtení menu se nezdařilo",
+      "error": "ValueError: Na hlavní stránce Čtyrky nebyla nalezena sekce Polední menu"
     }
   ]
 }
