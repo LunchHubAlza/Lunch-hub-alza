@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T18:07:13.712234+01:00",
-  "updated_label": "31.12.2026 18:07",
-  "date": "31.12.2026",
+  "updated_at": "2027-01-01T17:56:55.369709+01:00",
+  "updated_label": "01.01.2027 17:56",
+  "date": "01.01.2027",
   "restaurants": [
     {
       "name": "V Domově",
@@ -95,41 +95,10 @@
     {
       "name": "Hamburg",
       "url": "http://www.restauracehamburg.cz/",
-      "sections": [
-        {
-          "title": "Hlavní jídla",
-          "items": [
-            {
-              "name": "Husí kaldoun",
-              "price": "45 Kč"
-            },
-            {
-              "name": "Kuřecí medailonky podávané se smetanovými žampióny Portobello, šťouchané brambory s jarní cibulkou",
-              "price": "188 Kč"
-            },
-            {
-              "name": "Noky s grilovanými kousky telecího Hangeru a hoblinky parmazánu - cherry rajčátka, černé olivy, olivový olej",
-              "price": "190 Kč"
-            },
-            {
-              "name": "Filírovaná vepřová panenka na grilu, restované fazolové lusky se slaninou, bramborové krokety",
-              "price": "198 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Týdenní nabídka",
-          "items": [
-            {
-              "name": "Quesadilla s kuřecím masem- čedar, eidam, barevná paprika, šalotka - podávaná na směsi míchaných salátů, zakysaná smetana",
-              "price": "196 Kč"
-            }
-          ]
-        }
-      ],
-      "ok": true,
-      "status": "Menu načteno (5 položek)",
-      "error": ""
+      "sections": [],
+      "ok": false,
+      "status": "Načtení menu se nezdařilo",
+      "error": "ValueError: Na stránce nebyla nalezena sekce: Dnešní menu"
     },
     {
       "name": "U Holiše",
@@ -206,7 +175,7 @@
       "sections": [],
       "ok": false,
       "status": "Načtení menu se nezdařilo",
-      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: HTTP 200, text='Cookie consent Tento web používá soubory cookie. Dalším procházením tohoto webu vyjadřujete souhlas s jejich používáním.. Více informací zde. Nastavení Odmítnout Souhlasím Přejít na obsah AKCE O NÁS MENU GALERIE PRO DĚTI RECEPTY KARTA KONTAKTY +420 241 952 157English Rezervace NOCHE VIEJA 31/12 Po dobu obědů podáváme karafu vody nebo ledový čaj pas'; https://mexickaholesovice.cz/: HTTP 200,"
+      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: HTTP 200, text='Cookie consent Tento web používá soubory cookie. Dalším procházením tohoto webu vyjadřujete souhlas s jejich používáním.. Více informací zde. Nastavení Odmítnout Souhlasím Přejít na obsah AKCE O NÁS MENU GALERIE PRO DĚTI RECEPTY KARTA KONTAKTY +420 241 952 157English Rezervace V sobotu a v neděli denní nabídku nepřipravujeme, vyberte si, prosíme, z'; https://mexickaholesovice.cz/: HTTP 200,"
     },
     {
       "name": "Čtyrka",
