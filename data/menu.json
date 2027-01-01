@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T17:56:55.369709+01:00",
-  "updated_label": "01.01.2027 17:56",
+  "updated_at": "2027-01-01T18:17:22.621013+01:00",
+  "updated_label": "01.01.2027 18:17",
   "date": "01.01.2027",
   "restaurants": [
     {
@@ -175,7 +175,7 @@
       "sections": [],
       "ok": false,
       "status": "Načtení menu se nezdařilo",
-      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: HTTP 200, text='Cookie consent Tento web používá soubory cookie. Dalším procházením tohoto webu vyjadřujete souhlas s jejich používáním.. Více informací zde. Nastavení Odmítnout Souhlasím Přejít na obsah AKCE O NÁS MENU GALERIE PRO DĚTI RECEPTY KARTA KONTAKTY +420 241 952 157English Rezervace V sobotu a v neděli denní nabídku nepřipravujeme, vyberte si, prosíme, z'; https://mexickaholesovice.cz/: HTTP 200,"
+      "error": "RuntimeError: Playwright nedokázal načíst menu Mexické: https://www.mexickaholesovice.cz/: HTTP 403, text='www.mexickaholesovice.cz Přístup dočasně zablokován Vaše IP adresa byla dočasně zablokována kvůli podezřelé aktivitě, která vypadala jako útok. Blokace se během několika hodin sama zruší. Pokud si myslíte, že k zablokování došlo neprávem, kontaktujte prosím podporu na info@shoptet.cz a uveďte údaje níže. Údaje pro podporu: IP 20.171.3.183 · www.mex'; https://mexickaholesovice.cz/: HTTP 403,"
     },
     {
       "name": "Čtyrka",
